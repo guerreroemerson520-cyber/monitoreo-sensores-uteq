@@ -1,3 +1,5 @@
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/5e933f08-1a31-46cf-859e-a75fe9b10beb" />
+
 # Monitoreo de Sensores UTEQ — Campus La María
 
 Aplicación React + Vite conectada a Firebase Realtime Database para visualizar en tiempo real
